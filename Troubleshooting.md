@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## 'Library not Loaded' error
 ```
 dyld: Library not loaded: @rpath/libswiftAVFoundation.dylib
